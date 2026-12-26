@@ -1,0 +1,2 @@
+# hisobdon
+Hisobdon — privacy policy
